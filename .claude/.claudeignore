@@ -1,0 +1,36 @@
+# .claudeignore
+# Files and directories listed here will be ignored by Claude Code
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+out/
+*.min.js
+*.min.css
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.swp
+*.swo
+
+# Environment files with secrets
+.env.local
+.env.*.local
+
+# Large data files
+*.sqlite
+*.db
+*.csv
+*.json.gz
